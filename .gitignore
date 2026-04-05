@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+*.db
+*.log
+.venv/
+.env
+.omc/
+*.bak
+.DS_Store
